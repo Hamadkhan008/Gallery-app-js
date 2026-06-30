@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="brand">
+            <h1>Image Gallery</h1>
+        </div>
+
+        <nav class="top-nav" aria-label="Main navigation">
+            <a href="#gallery">Gallery</a>
+            <a href="#filters">Filters</a>
+            <a href="#contact">Contact</a>
+            <button
+                id="themeToggle"
+                class="theme-toggle"
+                aria-label="Toggle Theme"
+            >
+                🌙
+            </button>
+        </nav>
+    </header>
+
+    <!-- Filter Buttons -->
+    <section class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+    </section>
+
+    <!-- Gallery -->
+    <main class="gallery" id="gallery">
+
+        <article class="gallery-item" data-category="nature">
+            <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200"
+                alt="Mountain Landscape"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="animals">
+            <img
+                src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=1200"
+                alt="Dog Portrait"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Animals</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel">
+            <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+                alt="Travel Destination"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Travel</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+            <img
+                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1200"
+                alt="Modern Building"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Architecture</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="technology">
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200"
+                alt="Technology Setup"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Technology</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+            <img
+                src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200"
+                alt="Forest View"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="animals">
+            <img
+                src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1200"
+                alt="Wild Fox"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Animals</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel">
+            <img
+                src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200"
+                alt="Road Trip"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Travel</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="nature">
+            <img
+                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200"
+                alt="Sunlit Forest"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Nature</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="architecture">
+            <img
+                src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200"
+                alt="City Skyline"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Architecture</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="technology">
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200"
+                alt="Workspace Setup"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Technology</h3>
+            </div>
+        </article>
+
+        <article class="gallery-item" data-category="animals">
+            <img
+                src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?w=1200"
+                alt="Bird in Flight"
+                loading="lazy"
+            />
+            <div class="overlay">
+                <h3>Animals</h3>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="contact-card">
+            <h2>Contact Us</h2>
+            <p>Send a message with your name, phone number, and email.</p>
+            <form class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email address" required />
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="How can we help you?"></textarea>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>© 2026 Modern Image Gallery</p>
+            <nav aria-label="Footer navigation">
+                <a href="#gallery">Gallery</a>
+                <a href="#filters">Filters</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div
+        class="lightbox"
+        id="lightbox"
+        aria-hidden="true"
+    >
+        <button class="close-btn" aria-label="Close Lightbox">
+            &times;
+        </button>
+
+        <button class="nav-btn prev-btn" aria-label="Previous Image">
+            ❮
+        </button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+        </div>
+
+        <button class="nav-btn next-btn" aria-label="Next Image">
+            ❯
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
